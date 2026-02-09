@@ -1,0 +1,8 @@
+
+{
+  "name": "Expert Elite Marketing Hub",
+  "description": "منصة تداول تفاعلية احترافية مصممة خصيصاً لتجربة محاكاة واقعية وتحويل عالي الجودة.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
